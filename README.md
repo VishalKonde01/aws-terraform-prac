@@ -331,6 +331,6 @@ This repository documents my practical journey from **Terraform fundamentals to 
 
 ---
 
-⭐ **Learning by building...**
+⭐ **Learning by building.......**
 
 🚀 **Terraform + AWS | Infrastructure as Code | Cloud & DevOps**
